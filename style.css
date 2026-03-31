@@ -1,0 +1,133 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+}
+/*  Question 1:= */
+.q1 {
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.q1 input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.q1 button {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.q1 button:hover {
+    background: #0056b3;
+}
+#result {
+    margin-top: 15px;
+    padding: 10px;
+    background: #f3f8f3;
+    border-radius: 5px;
+}
+/*  Question 2 */
+.container {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 600px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.item {
+    margin-bottom: 20px;
+    text-align: left;
+}
+.item h2 {
+    margin-bottom: 5px;
+}
+.more-text {
+    display: none;
+}
+.item button {
+    padding: 8px 15px;
+    background: rgb(151, 214, 151);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+.item button:hover {
+    background: rgb(56, 80, 56);
+}
+/* Question 3*/
+form#studentForm {
+    margin-bottom: 15px;
+}
+form#studentForm input {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+form#studentForm button {
+    padding: 8px 12px;
+    background: #b8d452;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+form#studentForm button:hover {
+    background: #2ef15c;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background: #333;
+    color: white;
+}
+#editForm {
+    display: none;
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+#editForm input {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+#editForm button {
+    padding: 8px 12px;
+    background: #ffc107;
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#editForm button:hover {
+    background: #e0a800;
+}
